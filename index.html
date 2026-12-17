@@ -1,169 +1,216 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Suhana | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <!-- Particle Background -->
-  <div id="particles-js"></div>
-
-<!-- ======= NAVIGATION BAR ======= -->
-<nav class="nav-container">
-  <div class="nav-logo">Suhana</div>
-  <div id="nav-toggle" class="nav-toggle">☰</div>
-
-  <ul id="nav-menu" class="nav-menu">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#certifications">Certifications</a></li>
-    <li><a href="#achievements">Achievements</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
-
-<!-- Overlay for dim background -->
-<div id="overlay"></div>
-
-
-
-  <!-- Intro Splash -->
-  <div id="intro">
-    <h1>👋 Welcome</h1>
-    <h2>Hi, I'm <span class="highlight">Suhana S</span></h2>
-  </div>
-
-  <!-- Main Content -->
-  <div id="main-content" class="hidden">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Suhana S — Software Engineer</title>
+    <meta
+      name="description"
+      content="Suhana S, software engineer at Mphasis exploring automation, DevSecOps and AI. Explore projects, skills and credentials."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
     <header>
-      <h1>Suhana S 👩‍💻</h1>
-
-      <p>Aspiring Software Developer | CSE Student (Graduating 2026)</p>
-      <a href="Suhana_S_Rezume.pdf" target="_blank" class="resume-btn">📄 View My Resume</a>
+      <div class="wrap row">
+        <a class="brand" href="#home"
+          ><img src="mark.svg" alt="" />Suhana</a
+        >
+        <nav></nav>
+        <div class="row tools">
+          <button id="key" aria-label="Command palette">
+            ⌘ <small>Ctrl K</small></button
+          ><a class="btn glass" href="Suhana_S_Rezume.pdf" target="_blank"
+            >Resume <i data-icon="download"></i
+          ></a>
+          <button id="menu" aria-label="Menu" aria-expanded="false">
+            <i data-icon="menu"></i>
+          </button>
+        </div>
+      </div>
     </header>
-
-    <!-- About -->
-    <section id="about" class="row">
-      <div class="title">About Me</div>
-      <div class="content">
-       Final-year Computer Science and Engineering student with a strong foundation in software development and a passion for technology. Skilled in Java, Python, and basic C, with a growing interest in modern web and cloud technologies. Experienced in collaborating on impactful projects and dedicated to delivering clean, efficient, and scalable solutions.
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section id="skills" class="row">
-      <div class="title">Skills</div>
-      <div class="content">
-        <ul>
-          <li><b>Programming:</b> Java, Python, C(Basics)</li>
-          <li><b>Web:</b> HTML, CSS, JavaScript</li>
-          <li><b>Databases:</b> SQL</li>
-          <li><b>Tools:</b> ServiceNow, Git, GitHub, VS Code, Eclipse</li>
-          <li><b>Concepts:</b> DSA, OOP</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="row">
-      <div class="title">Projects</div>
-      <div class="content">
-        <div class="project">
-          <h3>Alumni Management System</h3>
-          <p>Responsive system with authentication, alumni filtering, and event registration. 
-          <a href="https://github.com/Suhana09/alumni_management_system" target="_blank">View on GitHub</a></p>
+    <main>
+      <section id="home">
+        <canvas aria-hidden="true"></canvas>
+        <div class="wrap hero">
+          <div class="intro">
+            <div class="label"><b></b>Hello, I'm</div>
+            <h1>Suhana <span>S</span></h1>
+            <h2>
+              Software Engineer <em>|</em><br /><span
+                >Automation &amp; DevSecOps Enthusiast</span
+              >
+            </h2>
+            <p>
+              I build intelligent automation solutions and explore emerging
+              technologies to make software and infrastructure simpler, smarter
+              and more secure.
+            </p>
+            <div class="row actions">
+              <a class="btn primary" href="#projects"
+                >Explore My Work <i data-icon="arrow"></i></a
+              ><a class="btn glass" href="#contact"
+                ><i data-icon="mail"></i> Let’s Connect</a
+              >
+            </div>
+            <div class="row socials"></div>
+          </div>
+          <div class="scene" aria-hidden="true">
+            <div class="orbit"></div>
+            <div class="orbit second"></div>
+            <img class="flux" src="flux.webp" alt="" fetchpriority="high" />
+            <div class="tile"><img src="python.svg" alt="" /></div>
+            <div class="tile"><i data-icon="terminal"></i></div>
+            <div class="tile"><img src="docker.svg" alt="" /></div>
+            <div class="tile"><img src="ansible.svg" alt="" /></div>
+          </div>
         </div>
-        <div class="project">
-        <h3>Day Capsule Scheduler (College Calendar of Events)</h3>
-        <p>
-          Created a lightweight pop-up application to display semester-wise college events. Enabled users to select date, month, and year, then view scheduled academic activities via GUI.
-        </p>
-      </div>
-      <div class="project">
-        <h3>AI Financial Advisor Lite</h3>
-        <p>
-          Built during a college hackathon, this AI-based project provides simplified financial advice using trained models for expense prediction and budgeting insights.
-        </p>
-      </div>
-        <div class="project">
-          <h3>Voting System using Blockchain</h3>
-          <p>Blockchain-based secure, transparent, and tamper-proof voting system.</p>
+        <a href="#about" class="scroll"><i></i>Scroll to explore</a>
+      </section>
+      <section id="about" class="wrap">
+        <div class="label">01 / About</div>
+        <h2>From code to automation<span>.</span></h2>
+        <div class="grid">
+          <article>
+            <a class="brand" href="Suhana_S_Rezume.pdf" target="_blank"
+              ><img src="mark.svg" alt="" />Suhana S ↗</a
+            >
+            <p>
+              I’m a Computer Science and Engineering graduate working at
+              Mphasis, deployed at Hewlett Packard Enterprise (HPE). I’m drawn
+              to tasks that engineers repeat every day and to the question of
+              which steps we can safely automate.
+            </p>
+            <p>
+              My interests span software development, cloud infrastructure,
+              DevOps, DevSecOps and AI.
+            </p>
+          </article>
+          <article class="timeline">
+            <details open>
+              <summary>Engineering degree · 9.22 CGPA</summary>
+              <p>
+                B.E. in Computer Science and Engineering at Nagarjuna College of
+                Engineering and Technology, Bengaluru.
+              </p>
+            </details>
+            <details>
+              <summary>Building with others</summary>
+              <p>
+                I worked on a responsive alumni platform and built AI Financial
+                Advisor Lite during a college hackathon.
+              </p>
+            </details>
+            <details>
+              <summary>Infrastructure and workflows</summary>
+              <p>
+                My experience with ServiceNow development and administration
+                includes creating applications and automating workflows. Today
+                I’m interested in bringing that approach to infrastructure.
+              </p>
+            </details>
+          </article>
         </div>
-      </div>
-    </section>
-
-   <!-- Certifications -->
-<section id="certifications" class="row">
-  <div class="title">Certifications</div>
-  <div class="content">
-    <div class="cert-carousel">
-      <button class="arrow left" onclick="moveSlide(-1)">&#10094;</button>
-
-      <div class="cert-slider">
-        <div class="cert-item"><img src="Servicenow CSA.jpeg" alt="Certification 1"></div>
-        <div class="cert-item"><img src="Servicenow CAD.jpg" alt="Certification 2"></div>
-        <div class="cert-item"><img src="Oracle Gen AI.jpeg" alt="Certification 3"></div>
-        <div class="cert-item"><img src="IoT nptel.jpeg" alt="Certification 4"></div>
-        <div class="cert-item"><img src="DBMS NPTEL.jpeg" alt="Certification 5"></div>
-        <div class="cert-item"><img src="GuviCertification - R71eV131K7xr12XF78.png" alt="Certification 6"></div>
-        <div class="cert-item"><img src="Simplilearn Gen AI.jpeg" alt="Certification 7"></div>
-        <div class="cert-item"><img src="Power BI.jpeg" alt="Certification 8"></div>
-        
-      </div>
-
-      <button class="arrow right" onclick="moveSlide(1)">&#10095;</button>
-    </div>
-  </div>
-</section>
-
-
-    <!-- Achievements -->
-    <section id="achievements" class="row">
-      <div class="title">Achievements</div>
-      <div class="content">
-        <ul>
-          <li>Secured <b>3 ⭐⭐⭐ in Java</b> on HackerRank</li>
-          <li>Solved <b>300+ coding problems</b> on CodeChef</li>
-          <li>Developed <b>AI Financial Advisor Lite</b> project in a college hackathon</li>
-          <li>Showcased <b>Smart Blind Stick</b> at Project Exhibition – SCINOVA</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="row">
-      <div class="title">Contact</div>
-      <div class="content">
-        <p>Email: <a href="mailto:suhanasuhana038@gmail.com">suhanasuhana038@gmail.com</a></p>
-        <p>
-          <a href="https://www.linkedin.com/in/suhana-s-0805012a4/" target="_blank">LinkedIn</a> |
-          <a href="https://github.com/Suhana-09" target="_blank">GitHub</a> |
-          <a href="https://leetcode.com/u/Suhana09/" target="_blank">LeetCode</a> |
-          <a href="https://www.hackerrank.com/profile/suhanasuhana038" target="_blank">HackerRank</a> |
-          <a href="https://www.codechef.com/users/apt_vivid_73" target="_blank">CodeChef</a>
-        </p>
-      </div>
-    </section>
-  </div>
-
-  <!-- Chatbot Floating Button -->
-  <div id="chatbot-icon" onclick="toggleChat()">💬</div>
-
-  <!-- Chatbot Window -->
-  <div id="chatbot-window">
-    <div id="chatbox">
-      <div id="chatlogs"></div>
-      <input type="text" id="userInput" placeholder="Ask me anything..." />
-      <button onclick="sendMessage()">Send</button>
-    </div>
-  </div>
-
-  <!-- Particle.js -->
-  <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
-  <script src="script.js"></script>
-</body>
+        <div id="achievements">
+          <h3>Achievements</h3>
+          <div class="grid stats">
+            <article><strong>300+</strong>CodeChef problems solved</article>
+            <article><strong>3 stars</strong>Java on HackerRank</article>
+            <article>
+              <strong>SCINOVA</strong>Smart Blind Stick exhibition
+            </article>
+            <article>
+              <strong>Hackathon</strong>AI Financial Advisor Lite
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="skills" class="wrap">
+        <div class="label">02 / Skills</div>
+        <h2>Technical toolkit<span>.</span></h2>
+        <div class="filters"></div>
+        <div class="grid cards"></div>
+      </section>
+      <section id="projects" class="wrap">
+        <div class="label">03 / Projects</div>
+        <h2>Selected work<span>.</span></h2>
+        <div class="filters"></div>
+        <div class="grid cards"></div>
+      </section>
+      <section id="experience" class="wrap">
+        <div class="label">04 / Experience</div>
+        <h2>Professional journey<span>.</span></h2>
+        <article class="timeline">
+          <div class="label">Current · Mphasis</div>
+          <h3>Software Engineer</h3>
+          <p>Deployed at Hewlett Packard Enterprise (HPE)</p>
+          <details open>
+            <summary>Automation &amp; DevSecOps</summary>
+            <p>
+              My areas of focus include infrastructure automation with Ansible
+              and Azure Local deployment automation.
+            </p>
+          </details>
+          <details>
+            <summary>Storage &amp; virtualization</summary>
+            <p>
+              I’m exploring how storage, networking and Hyper-V fit together in
+              virtualized environments.
+            </p>
+          </details>
+        </article>
+      </section>
+      <section id="certifications" class="wrap">
+        <div class="label">05 / Certifications</div>
+        <h2>Credentials<span>.</span></h2>
+        <div class="grid cards"></div>
+      </section>
+      <section class="wrap" id="terminal">
+        <div class="label">06 / Terminal</div>
+        <h2>Ask my terminal<span>.</span></h2>
+        <article class="console">
+          <div class="bar">● ● ●　 suhana@portfolio ~</div>
+          <div id="log" role="log">Welcome! Type help or choose a command.</div>
+          <form>
+            <label for="command">❯</label
+            ><input
+              id="command"
+              autocomplete="off"
+              spellcheck="false"
+              aria-label="Terminal command"
+              placeholder="help"
+            /><button aria-label="Run command">↵</button>
+          </form>
+        </article>
+        <div class="filters"></div>
+      </section>
+      <section id="contact" class="wrap">
+        <div class="label">07 / Contact</div>
+        <h2>Let’s <span>connect.</span></h2>
+        <p>Have a project in mind or want to talk automation?</p>
+        <a class="btn primary" href="mailto:suhanasuhana038@gmail.com"
+          ><i data-icon="mail"></i>suhanasuhana038@gmail.com</a
+        >
+        <div class="row socials"></div>
+        <div class="signal" aria-hidden="true"></div>
+      </section>
+    </main>
+    <footer class="wrap row">
+      <small>© 2026 Suhana S</small><a href="#projects">Projects</a
+      ><a href="https://github.com/Suhana-09">GitHub</a
+      ><a href="https://www.linkedin.com/in/suhana-s-0805012a4/">LinkedIn</a
+      ><a href="#home">Back to top ↑</a>
+    </footer>
+    <button id="launch" aria-label="Open terminal" title="Open terminal">
+      <i data-icon="terminal"></i>
+    </button>
+    <dialog aria-label="Portfolio explorer">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+    </dialog>
+    <div id="cursor"></div>
+  </body>
 </html>
 
