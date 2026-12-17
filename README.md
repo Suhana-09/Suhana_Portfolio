@@ -1,4 +1,4 @@
-# Suhana S. | Portfolio
+# Suhana S | Portfolio
 Serve this directory with any static server, or open index.html directly. No build or package installation is needed.
 
 For GitHub Pages, copy the contents of this directory to the existing publishing root. Keep the certificate and PDF filenames unchanged. Paths are relative to index.html.
